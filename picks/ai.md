@@ -50,3 +50,15 @@
 **数据**：★ 318,089 · JavaScript · 今天更新
 
 [GitHub](https://github.com/affaan-m/ECC)
+
+---
+
+## 4. obra/superpowers
+
+> 一套确实管用的智能体技能框架与软件开发方法论。
+
+**原始描述**：An agentic skills framework & software development methodology that works.
+
+**数据**：★ 334,297 · Shell · 11 天前更新
+
+[GitHub](https://github.com/obra/superpowers)
