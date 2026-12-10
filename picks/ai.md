@@ -86,3 +86,15 @@
 **数据**：★ 40,074 · Dart · 2 天前更新
 
 [GitHub](https://github.com/ccch1mneyyy/dsh-Go)
+
+---
+
+## 7. onehumanbeing/esp32-iphone-agent
+
+> 用一块 7 美元的 ESP32 让 AI 操作真机 iPhone：AirPlay 当眼睛、USB HID 当手，无需 Mac、开发者账号或越狱。
+
+**原始描述**：Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
+
+**数据**：★ 5,950 · Swift · 2 天前更新
+
+[GitHub](https://github.com/onehumanbeing/esp32-iphone-agent)
