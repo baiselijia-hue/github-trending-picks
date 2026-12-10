@@ -62,3 +62,15 @@
 **数据**：★ 334,297 · Shell · 11 天前更新
 
 [GitHub](https://github.com/obra/superpowers)
+
+---
+
+## 5. Significant-Gravitas/AutoGPT
+
+> 给你一支覆盖调研、内容、销售与运营的 AI 专家团队，可用托管平台或自建部署。
+
+**原始描述**：AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
+
+**数据**：★ 188,331 · Python · 2 天前更新
+
+[GitHub](https://github.com/Significant-Gravitas/AutoGPT)
