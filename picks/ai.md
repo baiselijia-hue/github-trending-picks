@@ -74,3 +74,15 @@
 **数据**：★ 188,331 · Python · 2 天前更新
 
 [GitHub](https://github.com/Significant-Gravitas/AutoGPT)
+
+---
+
+## 6. ccch1mneyyy/dsh-Go
+
+> 把 DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+
+**原始描述**：dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+
+**数据**：★ 40,074 · Dart · 2 天前更新
+
+[GitHub](https://github.com/ccch1mneyyy/dsh-Go)
